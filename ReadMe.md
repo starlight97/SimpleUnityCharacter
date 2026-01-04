@@ -24,8 +24,8 @@
 *   **특징:** `ChainUpdate`를 통해 매 프레임 로직을 수행합니다.
 
 ### 상태 구현체 (Concrete States)
-*   **[SimpleCharacterState_Move.cs](./SimpleCharacterState_Move.cs):** 목적지 이동 및 도착 체크 로직.
-*   **[SimpleCharacterState_Attack.cs](./SimpleCharacterState_Attack.cs):** 공격 애니메이션 및 타이밍 제어.
+*   **[SimpleCharacterStateMove.cs](./SimpleCharacterState_Move.cs):** 목적지 이동 및 도착 체크 로직.
+*   **[SimpleCharacterStateAttack.cs](./SimpleCharacterState_Attack.cs):** 공격 애니메이션 및 타이밍 제어.
 
 ### [SimpleCharacterData.cs](./SimpleCharacterData.cs)
 *   **역할:** 캐릭터의 데이터 컨테이너(Stat, Info)입니다.
